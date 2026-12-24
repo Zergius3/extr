@@ -1,0 +1,8 @@
+com.example.weatherlite.app-pngs-0 /Users/sergey/Desktop/weather_template/app/build/generated/res/pngs/debug
+com.example.weatherlite.app-updated_navigation_xml-1 /Users/sergey/Desktop/weather_template/app/build/generated/updated_navigation_xml/debug
+com.example.weatherlite.app-packageDebugResources-2 /Users/sergey/Desktop/weather_template/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.example.weatherlite.app-packageDebugResources-3 /Users/sergey/Desktop/weather_template/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.example.weatherlite.app-debug-4 /Users/sergey/Desktop/weather_template/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.example.weatherlite.app-debug-5 /Users/sergey/Desktop/weather_template/app/src/debug/res
+com.example.weatherlite.app-main-6 /Users/sergey/Desktop/weather_template/app/src/main/res
+gradleHome-0 /Users/sergey/.gradle

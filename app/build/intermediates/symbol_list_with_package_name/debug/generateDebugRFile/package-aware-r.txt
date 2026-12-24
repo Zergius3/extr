@@ -1,0 +1,3 @@
+com.example.weatherlite
+string app_name
+style Theme_WeatherLite
